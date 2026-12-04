@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Real Time Profiler
+GenericName=Resource Profiler
+Comment=Monitor game and process resource use
+Exec=rtp
+Icon=com.commandware.Rtp
+Terminal=false
+Categories=GTK;GNOME;System;Monitor;
+Keywords=CPU;GPU;memory;storage;performance;Steam;Proton;
+StartupNotify=true

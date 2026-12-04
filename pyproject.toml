@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "real-time-profiler"
+version = "0.1.0"
+description = "A native GNOME resource profiler for games and processes"
+readme = "README.md"
+requires-python = ">=3.12"
+
+[project.gui-scripts]
+rtp = "rtp.ui.app:main"
+
+[tool.setuptools.packages.find]
+include = ["rtp", "rtp.*"]

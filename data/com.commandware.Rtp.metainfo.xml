@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>com.commandware.Rtp</id>
+  <name>Real Time Profiler</name>
+  <summary>Track resource use while a game is running</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <developer id="com.commandware"><name>Commandware</name></developer>
+  <url type="homepage">https://git.commandware.com/daniele-viti/rtp</url>
+  <description>
+    <p>Watch CPU, memory, graphics and storage activity for a game or another process, without adding an overlay. Discover Steam sessions automatically or choose an executable to follow.</p>
+    <p>Inspect a live process tree’s resource totals, compare individual processes, and export recent session samples as CSV.</p>
+  </description>
+  <launchable type="desktop-id">com.commandware.Rtp.desktop</launchable>
+  <content_rating type="oars-1.1"/>
+  <supports><control>keyboard</control><control>pointing</control></supports>
+</component>

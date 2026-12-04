@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <title>Real Time Profiler</title>
+  <rect x="8" y="16" width="112" height="100" rx="24" fill="#164c56"/>
+  <rect x="8" y="12" width="112" height="98" rx="24" fill="#168779"/>
+  <rect x="18" y="22" width="92" height="72" rx="14" fill="#123e48"/>
+  <path d="M30 43h68M30 58h68M30 73h68" fill="none" stroke="#295561" stroke-width="2"/>
+  <path d="M25 67h15l8-21 12 35 14-50 9 28h20" fill="none" stroke="#98f5bd" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="94" cy="102" r="3" fill="#c7f5e0"/>
+</svg>
