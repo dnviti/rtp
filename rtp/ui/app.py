@@ -9,6 +9,7 @@ import sys
 from .widgets import Adw, Gtk, icon_button
 from gi.repository import Gio, GLib
 
+from rtp import __version__
 from rtp.core.api import Provider, Session, write_csv
 from .model import Controller, load_follow, save_follow
 from .profile import Profile
@@ -248,7 +249,8 @@ class Application(Adw.Application):
 
 
 def main(argv: list[str] | None = None) -> int:
-    parser = argparse.ArgumentParser(description="Profile a game or process on Linux")
+    parser = argparse.ArgumentParser(prog="rtp", description="Profile a game or process on Linux")
+    parser.add_argument("--version", action="version", version=f"%(prog)s {__version__}")
     parser.add_argument("--demo", action="store_true", help="use a synthetic workload instead of real processes")
     args = parser.parse_args(argv)
     if args.demo:

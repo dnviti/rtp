@@ -2,6 +2,47 @@
 
 Real Time Profiler (RTP) is a native GNOME app for watching a running game's CPU, memory, graphics and storage activity. It runs alongside the game: no overlay, injection or special launch command.
 
+![A live profile with CPU, memory, graphics and storage history](docs/screenshots/profile.png)
+
+![The Sessions page listing running games](docs/screenshots/sessions.png)
+
+*Both screenshots show the built-in synthetic demo (`rtp --demo`).*
+
+## Install
+
+Download the package for your distribution and `SHA256SUMS` from [GitHub Releases](https://github.com/dnviti/rtp/releases) into the same directory, then verify the download:
+
+```sh
+sha256sum --check --ignore-missing SHA256SUMS
+```
+
+Fedora 45:
+
+```sh
+sudo dnf install ./real-time-profiler-*.noarch.rpm
+```
+
+Debian 13 or Ubuntu 24.04:
+
+```sh
+sudo apt install ./real-time-profiler_*_all.deb
+```
+
+Start **Real Time Profiler** from the applications menu or run `rtp`. To uninstall:
+
+```sh
+sudo dnf remove real-time-profiler    # Fedora
+sudo apt remove real-time-profiler    # Debian, Ubuntu
+```
+
+### Build the packages
+
+With Podman installed, this writes the source tarball, the `.rpm`, the `.deb` and `SHA256SUMS` to `dist/`. `--test-install` also installs each package in a fresh Fedora, Debian and Ubuntu container and runs the demo under a headless compositor.
+
+```sh
+scripts/build-packages.sh --test-install
+```
+
 ## Run from the checkout
 
 On Linux, use Python 3.12 or newer with the distribution's PyGObject, pycairo and GI cairo bindings, GTK 4.14+ and libadwaita 1.5+. GPU readings are optional: use an NVIDIA driver providing `libnvidia-ml.so.1` or a DRM driver exposing client `fdinfo` counters. No Python packages need to be downloaded when these system bindings are present.
@@ -46,3 +87,7 @@ dbus-run-session -- mutter --headless --wayland --no-x11 --virtual-monitor 1100x
 ```
 
 The screenshot tool uses the real GTK renderer inside a private compositor and temporary config directory. Use `--page sessions --demo --empty` for the empty state or `--page profile --pid PID` for a process you own.
+
+## License
+
+[MIT](LICENSE). The AppStream metainfo file is CC0-1.0.

@@ -1,0 +1,6 @@
+option(
+  'python',
+  type: 'string',
+  value: 'python3',
+  description: 'Python interpreter (name or absolute path) written into the launcher shebang',
+)

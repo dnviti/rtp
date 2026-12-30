@@ -1,0 +1,11 @@
+#!/usr/bin/make -f
+
+%:
+	dh $@ --with python3 --buildsystem=meson
+
+override_dh_auto_configure:
+	dh_auto_configure -- -Dpython=/usr/bin/python3
+
+# The application modules live in a private directory, not in a Python path.
+override_dh_python3:
+	dh_python3 /usr/share/rtp
